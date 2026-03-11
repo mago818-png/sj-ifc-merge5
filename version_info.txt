@@ -1,0 +1,38 @@
+# UTF-8
+#
+# Windows Version Info for IFCmerge.exe
+# This file is referenced by IFCmerge.spec
+#
+
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(2, 0, 0, 0),
+    prodvers=(2, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          u'040904B0',
+          [
+            StringStruct(u'CompanyName',      u'IFCmerge'),
+            StringStruct(u'FileDescription',  u'IFCmerge — IFC Merger for Corenet X / IFCSG'),
+            StringStruct(u'FileVersion',      u'2.0.0.0'),
+            StringStruct(u'InternalName',     u'IFCmerge'),
+            StringStruct(u'LegalCopyright',   u'Open Source'),
+            StringStruct(u'OriginalFilename', u'IFCmerge.exe'),
+            StringStruct(u'ProductName',      u'IFCmerge Large File Edition'),
+            StringStruct(u'ProductVersion',   u'2.0.0.0'),
+          ]
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct(u'Translation', [1033, 1200])])
+  ]
+)
