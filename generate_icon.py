@@ -1,5 +1,5 @@
 """
-generate_icon.py — Creates IFCmerge app icon (icon.ico)
+generate_icon.py -- Creates IFCmerge app icon (icon.ico)
 Run this once before building: python generate_icon.py
 Requires: pip install Pillow
 """
@@ -67,19 +67,19 @@ try:
             sizes=[(s, s) for s in sizes],
             append_images=images[1:],
         )
-        print("✓ Icon saved to assets/icon.ico")
+        print("OK: Icon saved to icon.ico")
 
     make_icon()
 
 except ImportError:
-    # Pillow not available — create a minimal placeholder ICO
+    # Pillow not available -- create a minimal placeholder ICO
     import struct, os
 
     def write_minimal_ico():
         """Write a minimal valid 16x16 ICO file as placeholder."""
         
 
-        # 16x16 RGBA pixels — simple green square
+        # 16x16 RGBA pixels -- simple green square
         width = height = 16
         pixel = bytes([79, 255, 176, 255])  # RGBA: #4fffb0
         pixels = pixel * (width * height)
@@ -111,7 +111,7 @@ except ImportError:
         with open("icon.ico", "wb") as f:
             f.write(ico_header + ico_dir + bmp_header + pixels)
 
-        print("✓ Placeholder icon saved to assets/icon.ico (install Pillow for full icon)")
+        print("OK: Placeholder icon saved to icon.ico (install Pillow for full icon)")
 
     write_minimal_ico()
 
